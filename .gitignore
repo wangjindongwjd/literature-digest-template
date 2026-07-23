@@ -1,0 +1,21 @@
+# Sensitive local configuration and delivery state
+.env
+.delivery_state.json
+
+# Runtime output
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local tooling
+.vscode/
+.idea/
+Thumbs.db
